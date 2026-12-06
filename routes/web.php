@@ -217,3 +217,9 @@ Route::get('/email/confirmation/{user}/{hash}', [EmailVerificationController::cl
 if (app()->environment('local')) {
     Route::get('/apercu-email', fn () => new \App\Mail\WelcomeMail(\App\Models\User::first(), url('/')));
 }    
+
+Route::get('/app', function () {
+    return auth()->check()
+        ? redirect()->route(auth()->user()->homeRoute())
+        : redirect()->route('login');
+})->name('app.start');

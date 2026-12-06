@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#364C84">
+  <title>Hors connexion · AutoSur</title>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; box-sizing:border-box;
+           background:#fff; color:#1F2C50; font-family:Arial,Helvetica,sans-serif; text-align:center; }
+    .card { max-width:360px; }
+    img { width:88px; height:88px; border-radius:20px; }
+    h1 { margin:20px 0 8px; font-size:22px; color:#364C84; }
+    p { margin:0 0 20px; line-height:1.6; color:#5b678a; }
+    button { border:0; border-radius:999px; background:#364C84; color:#fff; padding:14px 28px; font-size:15px; font-weight:bold; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="/icons/icon-192.png" alt="AutoSur">
+    <h1>Vous êtes hors connexion</h1>
+    <p>AutoSur a besoin d'internet pour afficher vos informations. Vérifiez votre connexion, puis réessayez.</p>
+    <button onclick="location.reload()">Réessayer</button>
+  </div>
+</body>
+</html>
