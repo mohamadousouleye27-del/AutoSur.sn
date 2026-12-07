@@ -1,7 +1,7 @@
-const VERSION = 'autosur-v1';
+const VERSION = 'autosur-v2';
 const STATIC_CACHE = VERSION + '-static';
 const OFFLINE_URL = '/offline.html';
-const PRECACHE = [OFFLINE_URL, '/icons/icon-192.png', '/icons/icon-512.png'];
+const PRECACHE = [OFFLINE_URL, '/app-icons/icon-192.png', '/app-icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -31,7 +31,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Fichiers compilés (nom unique par version) et icônes : cache d'abord
-  if (url.pathname.startsWith('/build/') || url.pathname.startsWith('/icons/')) {
+  if (url.pathname.startsWith('/build/') || url.pathname.startsWith('/app-icons/')) {
     event.respondWith(
       caches.match(request).then((cached) => {
         if (cached) return cached;
